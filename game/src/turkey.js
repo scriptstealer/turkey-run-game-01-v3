@@ -10,7 +10,7 @@ const WALK_SPEED = 205;
 const SNEAK_SPEED = 115;
 const DASH_SPEED = 540;
 const DASH_TIME = 0.16;
-const DASH_COOLDOWN = 1.1;
+const DASH_COOLDOWN = 0.9;
 
 export class Turkey {
   constructor(x, y) {

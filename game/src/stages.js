@@ -133,14 +133,14 @@ const STAGE_DEFS = [
         { x: 640, y: 480 }, { x: 1080, y: 240 }, { x: 1080, y: 680 },
         { x: 200, y: 680 }, { x: 200, y: 240 },
       ],
-      patrolSpeed: 135, chaseSpeed: 230, vision: 310, visionAngle: 0.8,
+      patrolSpeed: 135, chaseSpeed: 215, vision: 310, visionAngle: 0.8,
     },
     cook: {
       spawn: { x: 640, y: 260 },
       waypoints: [
         { x: 640, y: 260 }, { x: 300, y: 480 }, { x: 980, y: 480 },
       ],
-      patrolSpeed: 120, chaseSpeed: 240, vision: 250, visionAngle: 0.9,
+      patrolSpeed: 120, chaseSpeed: 220, vision: 230, visionAngle: 0.9,
     },
   },
 ];
