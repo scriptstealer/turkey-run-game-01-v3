@@ -42,5 +42,19 @@
 - Screenshots: 4 real renders, 1280x800 JPEG, quality 82, each <=256 KiB
   (77,401 / 54,345 / 55,686 / 45,660 bytes).
 - main.ts proof run: exit 0 twice, outputs byte-identical; dossier.json
-  373,753 B.
-- (kit check + submission results go here)
+  373,693 B (final commit).
+- Kit check (commit 356c9de, bundle a4b1e494...): 13 passed, 1 failed,
+  6 skipped, 5 at submission. thinking_reproduces 98.3% authored
+  (1324/1346), entrypoint main.ts 10 authored lines, thinking_revised
+  (main.js from 4 messages), thinking_turns 52, transcripts_run_record
+  passes, thinking_own_work passes, license MIT, competition open.
+  ONLY failure: thinking_priced — 0 usage rows (a subagent's usage row
+  is written only once its run completes, so it cannot attach its own).
+  FIX (top-level agent, after this build run ends): run the muse.db
+  SELECT for agent_ids 3df828f7-0ffc-4e96-a0ac-2ae513168d01 (top-level)
+  and ee1706cc-141f-45e0-a32b-c0246c009537 (this build), write rows
+  unchanged to ~/.makefun/muse-usage-turkey-run-game-01-v3.jsonl,
+  re-bundle with --muse-usage, re-run check (expect 14 passed, 0 failed),
+  then submit. See ~/workspace/makefun/submission-turkey-run-game-01-v3.txt.
+- Repo: https://github.com/scriptstealer/turkey-run-game-01-v3
+- (submission id goes here once the top-level agent submits)
